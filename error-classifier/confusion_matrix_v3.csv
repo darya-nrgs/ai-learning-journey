@@ -1,0 +1,6 @@
+error_type,calculation,concept,incomplete,misread,notation
+calculation,1,2,1,0,0
+concept,0,31,0,1,0
+incomplete,0,3,0,0,0
+misread,0,0,0,1,0
+notation,0,5,0,1,1
